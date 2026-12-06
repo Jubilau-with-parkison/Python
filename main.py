@@ -13,3 +13,7 @@ elif idade >= 12:
     print("É um adolescente, ", idade)
 else:
     print("É uma criança", idade)
+
+def comprimentar(nome):
+    print("Olá ", nome)
+comprimentar("Pedro")
